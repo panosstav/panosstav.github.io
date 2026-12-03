@@ -27,4 +27,4 @@ financial markets and global trade.
 I worked for 2 years as a Technical Coordinator at Technomar Shipping Inc., which is the manager of [Global Ship Lease Inc.](https://www.globalshiplease.com/) (NYSE: GSL). The responsibilities encompass overseeing various technical aspects involved in the operation and maintenance of a fleet consisting of bulk carrier vessels. The responsibilities encompass mechanical engineering, data analytics, 
 and budgeting solutions.
 
-During my less than a year tenure in [Velos Shipping](https://velosshipping.com/en), I gained first hand experience with attending vessels (~120 days) for account of the technical department needs.
+During my less than a year tenure in [Velos Shipping](https://velosshipping.com/en), I gained first hand experience with attending vessels (~120 days) for account of the technical department needs incuding 60-day dry dock experience.
