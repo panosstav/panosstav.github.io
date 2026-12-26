@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Naval Arcitecture & Marine Engineer
+subtitle: Naval Architecture & Marine Engineer
 
 #profile:
 #  align: right
@@ -21,9 +21,9 @@ social: true  # includes social icons at the bottom of the page
 
 Hi, I'm Panagiotis. I am a graduate with a diploma (joint degree B.Sc. & M.Sc.) from [School of Naval Architecture and Marine Engineering](http://www.naval.ntua.gr/) at the [National Technical University of Athens](https://www.ntua.gr/en/) (NTUA). My thesis title was "Operational Assessment of Marine Diesel Generators using Data", in which I deployed data analytics tools and regression analysis to model the fuel oil consumption of the generators.
 
-Moreover, I was a Chartering Intern at [Latsco Marine Management Inc.](https://www.latsco.com/en), where I Explored how the company executes voyage and time chart calculations, composes charter party forms, checks clauses, and monitored the procedure of chartering a vessel, while kept track of the 
+Moreover, I was a Chartering Intern at [Latsco Marine Management Inc.](https://www.latsco.com/en), where I explored how the company executes voyage and time chart calculations, composes charter party forms, checks clauses, and monitored the procedure of chartering a vessel, while keeping track of the 
 financial markets and global trade.
 
 I worked for 2 years as a Technical Coordinator at Technomar Shipping Inc., which is the manager of [Global Ship Lease Inc.](https://www.globalshiplease.com/) (NYSE: GSL). The responsibilities encompass overseeing various technical aspects involved in the operation and maintenance of a fleet consisting of bulk carriers and containerships. The responsibilities encompass mechanical engineering, data analytics, and budgeting solutions.
 
-During my less than a year tenure in [Velos Shipping](https://velosshipping.com/en) as an Assistant Superintendent Engineer, I gained first hand experience with attending vessels (~120 days) for account of the technical department incuding 60-day dry dock experience.
+During my less than a year tenure in [Velos Shipping](https://velosshipping.com/en) as an Assistant Superintendent Engineer, I gained first-hand experience with attending vessels (~120 days) for account of the technical department including 60-day dry dock experience.
